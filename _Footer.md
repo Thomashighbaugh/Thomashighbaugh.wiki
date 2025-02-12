@@ -1,2 +1,3 @@
 ### Thank you for checking out my GitHub Profile README!
-## Feel Free to Take Whatever Need
+## Feel Free to Take Whatever You Want!
+... **but leaving a star would be nice** ...
